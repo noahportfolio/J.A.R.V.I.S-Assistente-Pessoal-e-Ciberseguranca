@@ -8,7 +8,7 @@
 ## Autoria
 * **Idealizador(a) e Desenvolvedor(a):** Noah S. Vieira
 * **Ano de criação:** 2026
-* **Contato:** [\[Seu e-mail profissional, LinkedIn ou perfil do GitHub\]](https://site-noah.onrender.com/)
+* **Contato:** (https://site-noah.onrender.com/)
 * **Contato:** 
 
 ## Direitos e Restrições
