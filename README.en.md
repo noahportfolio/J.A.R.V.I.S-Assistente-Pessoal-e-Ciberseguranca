@@ -6,7 +6,7 @@ Personal AI assistant built with a primary focus on **cybersecurity and protecti
 
 > **On the name:** *J.A.R.V.I.S* is a symbolic default name used for demonstration — a playful touch that makes the experience more engaging. The assistant is customizable so users can edit its name to whatever suits them best.
 
-> **Authorship & IP Notice:** Conceived and developed by **[Your Full Name]**. All rights reserved. Source code is not published in this repository as this project is under active development for future commercial release.
+> **Authorship & IP Notice:** Conceived and developed by **[Noah Souza Vieira]**. All rights reserved. Source code is not published in this repository as this project is under active development for future commercial release.
 
 ## About the Project
 
