@@ -6,7 +6,7 @@ Assistente pessoal desenvolvido com foco principal em **cibersegurança e prote�
 
 > **Sobre o nome:** *J.A.R.V.I.S* é o nome simbólico e padrão da demonstração — uma referência divertida que torna a interação mais leve. O assistente é personalizável e permite que o usuário edite o nome conforme preferir.
 
-> **Aviso de Autoria e Propriedade:** Projeto idealizado e desenvolvido por **[Seu Nome Completo]**. Todos os direitos reservados. O código-fonte não é publicado neste repositório por se tratar de um produto em desenvolvimento com fins comerciais futuros.
+> **Aviso de Autoria e Propriedade:** Projeto idealizado e desenvolvido por **[Noah Souza Vieira]**. Todos os direitos reservados. O código-fonte não é publicado neste repositório por se tratar de um produto em desenvolvimento com fins comerciais futuros.
 
 ## Sobre o Projeto
 
